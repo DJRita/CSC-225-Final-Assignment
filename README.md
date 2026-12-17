@@ -14,5 +14,5 @@ why you split things that way
 **One thing that went wrong**: My code is based off past projects we had worked on within class. One specific thing that bugged me was that the CSV file which I had used for the cafe orders didn't work at all, no matter what method I tried to fix it and make the code detect and read the file. However, now, I had added commas in-between categories and it had fixed the code. Thank goodness, as otherwise I would've gone insane.
 
 ---
-- I, Julie Dorchhuon, wrote the "Data notes", "How I used rich" and "My question" sections
+- I, Julie Dorchhuon, wrote the "My question", "My data", "My classes" and "One thing that went wrong" sections
 myself, without an LLM.
