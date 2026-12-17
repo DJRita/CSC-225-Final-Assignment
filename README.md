@@ -1,7 +1,7 @@
 # CSC-225-Final-Assignment
 Final project where students are required to build their own tools.
 **By: Julie Dorchhuon**
-Run it with: `uv run main43.py`
+Run it with: `python main43.py`
 ## Data notes
 
 **My question**: "What apps do I spend the most time on?" This is important to me as although I am aware that I have a higher screentime than most people, I am unaware of what apps I collectively spend the most time on. This can help me in the future by tracking trends on whether I had been spending too much time on a specific app and need to cut back a little.
