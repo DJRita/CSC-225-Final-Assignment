@@ -6,7 +6,7 @@ Run it with: `uv run main.py`
 
 **My question**: "What apps do I spend the most time on?" This is important to me as although I am aware that I have a higher screentime than most people, I am unaware of what apps I collectively spend the most time on. This can help me in the future by tracking trends on whether I had been spending too much time on a specific app and need to cut back a little.
 
-**My data** (at least 60 words): I collected my data using the Screen Time feature within my IPhone's settings. Unfortunately, I was unable to directly export the files within, so I had to manually record what apps I was using and for how long. It's 2 weeks worth of records. Unnecessary parts condensed such as the 'Other' category contains the total amount of screentime I spent on other apps that I don't usually use on a regular basis. Instagram, TikTok, YouTube, and Safari were selected as individual categories because they appeared consistently, almost everyday.
+**My data**: I collected my data using the Screen Time feature within my IPhone's settings. Unfortunately, I was unable to directly export the files within, so I had to manually record what apps I was using and for how long. It's 2 weeks worth of records. Unnecessary parts condensed such as the 'Other' category contains the total amount of screentime I spent on other apps that I don't usually use on a regular basis. Instagram, TikTok, YouTube, and Safari were selected as individual categories because they appeared consistently, almost everyday.
 
 **My classes**: each class, what it holds, what its methods do, and
 why you split things that way
