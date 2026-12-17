@@ -1,0 +1,20 @@
+[project]
+name = "final-assignment"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "DJRita", email = "jdorchhuon@gmail.com" }
+]
+requires-python = ">=3.9"
+dependencies = [
+    "polars>=1.36.1",
+    "rich>=15.0.0",
+]
+
+[project.scripts]
+final-assignment = "final_assignment:main"
+
+[build-system]
+requires = ["uv_build>=0.12.21,<0.13.0"]
+build-backend = "uv_build"
